@@ -1,0 +1,152 @@
+<!doctype html>
+<html>
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Happy Valentine ❤️</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Definitely Not Coercive</title>
+<style>
+    :root { color-scheme: light dark; }
+body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      margin: 0;
+      min-height: 100 vh;
+display: grid;
+place-items: center;
+      height: 100 vh;
+      font-family: Arial, sans-serif;
+      background: #ffe6f0;
+      background: radial-gradient (circle at top, #f7f7ff, #e9e9ff);
+    }
+    .card {
+      background: rgba (255,255,255,0.85);
+      border: 1 px solid rgba (0,0,0,0.08);
+      border-radius: 18 px;
+      padding: 28 px;
+      width: min (520 px, calc (100 vw - 32 px));
+      box-shadow: 0 10 px 30 px rgba (0,0,0,0.08);
+text-align: center;
+}
+    h1 { margin: 0 0 10 px; font-size: 1.6 rem; }
+    p { margin: 0 0 18 px; opacity: 0.8; }
+    .buttons {
+      display: flex;
+      gap: 14 px;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: 10 px;
+    }
+button {
+      padding: 14 px 26 px;
+      font-size: 18 px;
+      border-radius: 25 px;
+border: none;
+      border-radius: 999 px;
+      padding: 14 px 22 px;
+      font-weight: 700;
+cursor: pointer;
+      margin: 10 px;
+      transform-origin: center;
+      transition: transform 200 ms ease, filter 200 ms ease, opacity 200 ms ease;
+      user-select: none;
+    }
+    #yesBtn {
+      background: #2ecc71;
+      color: white;
+      box-shadow: 0 10 px 18 px rgba (46, 204, 113, 0.25);
+}
+    #yesBtn {
+      background: #ff4d6d;
+    #noBtn {
+      background: #e74c3c;
+color: white;
+      box-shadow: 0 10 px 18 px rgba (231, 76, 60, 0.22);
+    }
+    #msg {
+      margin-top: 16 px;
+      min-height: 1.4 em;
+      font-weight: 600;
+}
+    #noBtn {
+      background: #ccc;
+    .tiny-note {
+      margin-top: 10 px;
+      font-size: 0.9 rem;
+      opacity: 0.65;
+}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Will you click “Yes”?</h1>
+    <p>(Totally voluntary. Definitely.)</p>
+
+    <div class="buttons">
+      <button id="yesBtn" aria-label="Yes">Yes</button>
+      <button id="noBtn" aria-label="No">No</button>
+    </div>
+
+    <div id="msg" aria-live="polite"></div>
+    <div class="tiny-note">Click “No” a few times and watch what happens 👀</div>
+  </div>
+
+  <script>
+    constyesBtn = document.getElementById("yesBtn");
+    constnoBtn = document.getElementById("noBtn");
+    constmsg = document.getElementById("msg");
+
+    letyesScale = 1;
+    letnoScale = 1;
+
+    functionapplyScales() {
+      yesBtn.style.transform = `scale(${yesScale})`;
+      noBtn.style.transform = `scale(${noScale})`;
+      noBtn.style.opacity = String(Math.max(0.25, noScale)); // fades a bit as it shrinks
+    }
+
+<h1>Will you be my Valentine? 💖</h1>
+    noBtn.addEventListener("click", () => {
+      // Make Yes grow faster than No shrinks
+      yesScale = Math.min(6, yesScale * 1.25);
+      noScale = Math.max(0.35, noScale * 0.92);
+
+<button id="yes" onclick="yesClicked()">Yes</button>
+<button id="no" onclick="noClicked()">No</button>
+      applyScales();
+
+<p id="msg"></p>
+      constlines = [
+        "Interesting choice…",
+        "Are you sure?",
+        "This is getting awkward.",
+        "Okay, but like… why?",
+        "At this point, “Yes” is right there."
+      ];
+      msg.textContent = lines[Math.floor(Math.random() * lines.length)];
+    });
+
+<script>
+functionyesClicked() {
+  document.body.innerHTML =
+    "<h1>Yay! ❤️🥰</h1><p>You made my day!</p>";
+}
+functionnoClicked() {
+  document.getElementById("msg").innerText =
+    "Hmm… try again 😏";
+}
+</script>
+    yesBtn.addEventListener("click", () => {
+      msg.textContent = "✅ You clicked Yes! (Thank you for your totally free choice.)";
+      // Optional: reset after success
+      yesScale = 1;
+      noScale = 1;
+      applyScales();
+    });
+
+    applyScales();
+  </script>
+</body>
+</html>
